@@ -1,0 +1,35 @@
+:root {
+  /* Brand Palette */
+  --fc-red: #f11306;
+  --fc-red-text: #d91408;
+  --fc-red-dark: #b80f06;
+  --fc-red-soft: rgba(241, 19, 6, 0.08);
+  --fc-white: #ffffff;
+  --fc-black: #000000;
+  --fc-ink: #111111;
+  --fc-text: #1f1f1f;
+  --fc-muted: #666666;
+  --fc-light-muted: #8a8a8a;
+  --fc-surface: #f5f5f5;
+  --fc-surface-warm: #f2f1ef;
+  --fc-border: #e6e6e6;
+  --fc-border-light: #efefef;
+  --fc-stock-bg: #dcf4e4;
+  --fc-stock-text: #1f6b3b;
+
+  /* Typography — Unified Brand Font (Montserrat) */
+  --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-brand: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout */
+  --container-max: 1520px;
+  --container-wide: 100%;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.04);
+  --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.25);
+  --transition-fast: 0.2s ease;
+  --transition-med: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
